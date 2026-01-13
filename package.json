@@ -1,0 +1,23 @@
+{
+  "name": "alluneedfor-hackathon",
+  "version": "1.0.0",
+  "description": "Complete hackathon toolkit with AI prompts, tools, guides and resources for winning hackathons",
+  "keywords": [
+    "hackathon",
+    "hackathon-resources",
+    "coding-competition",
+    "developer-tools",
+    "ai-prompts",
+    "devpost",
+    "mlh",
+    "hackathon-starter",
+    "rapid-prototyping",
+    "coding-tools"
+  ],
+  "author": "AllUNeedFor Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SujalGc99/Hackathon_prep.git"
+  }
+}
