@@ -6,7 +6,7 @@ This project is fueled by the community. A massive thank you to everyone who has
 *(Become a supporter to see your name here!)*
 
 ## ⌨️ Code Contributors
-- **@gcsuj** (Creator)
+- **@SujalGc99** (Creator)
 - *(Open a PR to add your name!)*
 
 ## ☕ Buy us a coffee

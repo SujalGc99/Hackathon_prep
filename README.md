@@ -58,7 +58,7 @@ Learn from the best. Check out `examples/winning-projects/` to see how others wo
 
 ## ✨ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=gcsuj/AllUNeedFor-Hackathon&type=Date)](https://star-history.com/#gcsuj/AllUNeedFor-Hackathon&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=SujalGc99/Hackathon_prep&type=Date)](https://star-history.com/#SujalGc99/Hackathon_prep&Date)
 
 ## 🤝 Contributing
 
@@ -71,7 +71,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  <a href="https://github.com/gcsuj/AllUNeedFor-Hackathon/stargazers">
+  <a href="https://github.com/SujalGc99/Hackathon_prep/stargazers">
     <img src="https://img.shields.io/static/v1?label=Star%20This%20Repo&message=%E2%AD%90&color=face38&style=for-the-badge" alt="Star this repo"/>
   </a>
 </p>
